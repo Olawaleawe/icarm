@@ -7,7 +7,7 @@
 <!-- badges: end -->
 
 **icarm** provides a unified, general-purpose R framework for
-**Interpretable, Accountable and Responsible Machine Learning (ICARM)**
+**Interpretable, Contextual-Accountable and Responsible Machine Learning (ICARM)**
 that works with any clean tabular data across any application domain.
 
 > *"Algorithmic decisions must be interpretable, auditable, and fair
