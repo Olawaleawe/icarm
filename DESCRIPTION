@@ -1,0 +1,56 @@
+Package: icarm
+Title: Interpretable, Accountable and Responsible Machine Learning
+Version: 0.1.0
+Authors@R: c(
+    person("Olushina Olawale", "Awe",
+           email = "olawaleawe@gmail.com",
+           role  = c("aut", "cre")),
+    person("Ludwigsburg University of Education", role = "fnd")
+    )
+Description: A general-purpose framework for Interpretable, Accountable
+    and Responsible Machine Learning (ICARM) that works with any clean
+    tabular data across any application domain including healthcare,
+    finance, social science, business, and education. Automatically
+    detects whether a prediction task is binary classification,
+    multi-class classification, or regression from the target variable
+    type. Provides a unified entry point icarm_fit() supporting both
+    interpretable learners (CART, logistic regression, linear regression,
+    GAM) and extended learners (random forest, XGBoost, SVM) with
+    consistent interfaces for global and local model explanation,
+    group-level fairness auditing across protected attributes,
+    probability calibration, threshold analysis, multi-model comparison,
+    reproducible JSON audit trails, and accountability scorecards.
+    Extends the civic.icarm framework (Awe 2025)
+    <https://cran.r-project.org/package=civic.icarm> to general-purpose
+    applications beyond civic and political education.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Language: en-GB
+Depends: R (>= 4.1.0)
+Imports:
+    stats,
+    utils,
+    rpart (>= 4.1.0),
+    ggplot2 (>= 3.3.0),
+    dplyr (>= 1.0.0),
+    tidyr (>= 1.1.0),
+    tibble (>= 3.1.0),
+    purrr (>= 0.3.0),
+    rlang (>= 1.0.0),
+    jsonlite (>= 1.7.0),
+    digest (>= 0.6.27)
+Suggests:
+    randomForest (>= 4.7.0),
+    xgboost (>= 1.6.0),
+    e1071 (>= 1.7.0),
+    mgcv (>= 1.8.0),
+    glmnet (>= 4.0.0),
+    nnet (>= 7.3.0),
+    DALEX (>= 2.0.0),
+    pROC (>= 1.16.0),
+    vip (>= 0.3.0),
+    testthat (>= 3.0.0),
+    covr (>= 3.5.0)
+Config/testthat/edition: 3
+LazyData: true
+RoxygenNote: 7.3.3

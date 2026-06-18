@@ -1,0 +1,8 @@
+^.*\.Rproj$
+^data-raw$
+^cran-comments\.md$
+^setup_and_test\.R$
+^README\.Rmd$
+^\.github$
+^output$
+^build$
