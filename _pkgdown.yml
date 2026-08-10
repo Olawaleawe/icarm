@@ -1,0 +1,36 @@
+url: https://Olawaleawe.github.io/icarm/
+
+template:
+  bootstrap: 5
+  bootswatch: flatly
+
+navbar:
+  structure:
+    left: [intro, reference, articles, news]
+  components:
+    articles:
+      text: Vignettes
+      menu:
+      - text: Healthcare
+        href: articles/icarm-healthcare.html
+      - text: Finance
+        href: articles/icarm-finance.html
+      - text: Social Science
+        href: articles/icarm-social.html
+
+reference:
+  - title: "Model training"
+    contents: [icarm_fit, icarm_split, icarm_metrics, icarm_compare, icarm_cv]
+  - title: "Explanation"
+    contents: [icarm_explain, icarm_explain_local, icarm_shap, icarm_pdp, icarm_ale]
+  - title: "Fairness"
+    contents: [icarm_fairness, icarm_equity_summary, icarm_equalized_odds_curve]
+  - title: "Diagnostics"
+    contents: [icarm_learning_curve, icarm_calibrate, icarm_thresholds,
+               icarm_drift]
+  - title: "Accountability"
+    contents: [icarm_audit, icarm_scorecard]
+  - title: "Visualisation"
+    contents: starts_with("icarm_plot_")
+  - title: "Datasets"
+    contents: [icarm_medical, icarm_financial, icarm_racism_survey]
